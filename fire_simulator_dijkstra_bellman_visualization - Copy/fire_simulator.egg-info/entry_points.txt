@@ -1,0 +1,2 @@
+[console_scripts]
+fire-sim = fire_simulator.__main__:main
